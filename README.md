@@ -1,5 +1,7 @@
 # emisar
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-andrewdryga-emisar-83a66894/badge.svg)](https://www.tensorblock.co/mcp/servers/github-andrewdryga-emisar-83a66894)
+
 **Leave the agent working. Keep production authority bounded.**
 
 emisar gives AI agents remote access to infrastructure through CLI or MCP.
